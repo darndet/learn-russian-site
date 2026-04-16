@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head><meta charset="UTF-8">
+   <style>
+   body {
+   font-family: arial;
+   background: #f5f5f5;
+   text-align: center;}
+
+   .word {
+   background: white;
+   margin: 10px auto;
+   padding: 15px;
+   width: 300px;
+   border-radius: 10px;
+   font-size: 18px;}
+   </style>
+</head>
+<script>
+    function toggleQuiz()
+    {
+    const learn = document.getElementById("learnMode");
+    const quiz = document.getElementById("quizOverlay");    
+    if (quiz.style.display === "block") {
+        quiz.style.display ="none";
+        learn.style.opacity = "1";}
+    else {
+        quiz.style.display = "block";
+        learn.style.opacity = "0.1";}
+    }
+</script>
+<body>
+    <button onclick="toggleQuiz()">Quiz Mode</button>
+   <h1>
+   learn russian vocabulary for free</h1>
+    <p>learn russian words with english and hebrew translations</p>
+    <div id="learnMode">
+        <div class="word">Привет — Hello — שלום</div>      
+        <div class="word">Спасибо — Thank you — תודה</div>
+        <div class="word">Да — Yes — כן</div>
+        </div>
+        <div id="quizOverlay" style="display:none;">
+        <p>QUIZ MODE ACTIVE</p>
+    </div>
+</body>
+</html>
